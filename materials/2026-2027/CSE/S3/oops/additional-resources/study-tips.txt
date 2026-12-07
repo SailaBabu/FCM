@@ -1,0 +1,6 @@
+DEMONSTRATION MATERIAL - sample study tips.
+
+1. Type out every example yourself instead of copy-pasting.
+2. Change one thing in a working program and predict the result before running it.
+3. Explain each concept aloud in your own words.
+4. Practise reading compiler error messages carefully.

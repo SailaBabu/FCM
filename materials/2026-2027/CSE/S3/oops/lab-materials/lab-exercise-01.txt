@@ -1,0 +1,13 @@
+DEMONSTRATION MATERIAL - not an official lab manual.
+
+Lab Exercise 1: Classes and Objects
+-----------------------------------
+Aim: Create and use classes and objects in Java.
+
+Tasks
+1. Create a class Rectangle with length and width.
+2. Add a method area() and a method perimeter().
+3. In main(), create two Rectangle objects and print their area and perimeter.
+4. Make the fields private and add getters and setters.
+
+Expected learning: constructors, encapsulation, object creation.

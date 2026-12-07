@@ -1,0 +1,15 @@
+{
+  "subjectName": "OOPS",
+  "subjectCode": "25VJPBCST304",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "2024",
+  "description": "To teach the core object-oriented principles such as abstraction, encapsulation, inheritance, and polymorphism, robust error-handling using exception mechanisms to ensure program reliability.",
+  "modules": [
+    { "id": "module-01", "name": "OOP Concepts" },
+    { "id": "module-02", "name": "Polymorphism" },
+    { "id": "module-03", "name": "Interfaces" },
+    { "id": "module-04", "name": "Exception Handling" }
+  ]
+}

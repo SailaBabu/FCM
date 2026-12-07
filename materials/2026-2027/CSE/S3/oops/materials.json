@@ -1,0 +1,26 @@
+{
+  "materials": [
+    { "title": "Module Outline (from supplied details)", "category": "syllabus", "type": "Syllabus", "file": "syllabus/module-outline.md", "description": "Demonstration outline built from the supplied subject details. Not the official syllabus." },
+
+    { "title": "Module 1 Lecture Notes", "category": "modules", "module": "module-01", "type": "Lecture Notes", "file": "modules/module-01/lecture-notes.md", "description": "Demonstration notes: classes, objects, abstraction, encapsulation, inheritance." },
+    { "title": "BankAccount.java", "category": "sample-programs", "module": "module-01", "type": "Sample Program", "file": "sample-programs/BankAccount.java", "description": "Encapsulation with private fields." },
+    { "title": "Inheritance.java", "category": "sample-programs", "module": "module-01", "type": "Sample Program", "file": "sample-programs/Inheritance.java", "description": "Single inheritance with extends and super." },
+
+    { "title": "Module 2 Lecture Notes", "category": "modules", "module": "module-02", "type": "Lecture Notes", "file": "modules/module-02/lecture-notes.md", "description": "Demonstration notes: overloading and overriding." },
+    { "title": "Polymorphism.java", "category": "sample-programs", "module": "module-02", "type": "Sample Program", "file": "sample-programs/Polymorphism.java", "description": "Overloading and run-time polymorphism." },
+
+    { "title": "Module 3 Lecture Notes", "category": "modules", "module": "module-03", "type": "Lecture Notes", "file": "modules/module-03/lecture-notes.md", "description": "Demonstration notes: interfaces and abstract classes." },
+    { "title": "InterfaceDemo.java", "category": "sample-programs", "module": "module-03", "type": "Sample Program", "file": "sample-programs/InterfaceDemo.java", "description": "One interface, several implementations." },
+
+    { "title": "Module 4 Lecture Notes", "category": "modules", "module": "module-04", "type": "Lecture Notes", "file": "modules/module-04/lecture-notes.md", "description": "Demonstration notes: try, catch, finally, throw, throws." },
+    { "title": "ExceptionDemo.java", "category": "sample-programs", "module": "module-04", "type": "Sample Program", "file": "sample-programs/ExceptionDemo.java", "description": "Built-in and user-defined exceptions." },
+
+    { "title": "Assignment 1 (Modules 1 and 2)", "category": "assignments", "type": "Assignment", "file": "assignments/assignment-01.md", "description": "Demonstration practice questions." },
+    { "title": "Assignment 2 (Modules 3 and 4)", "category": "assignments", "type": "Assignment", "file": "assignments/assignment-02.md", "description": "Demonstration practice questions." },
+
+    { "title": "Lab Exercise 1: Classes and Objects", "category": "lab-materials", "type": "Lab Manual", "file": "lab-materials/lab-exercise-01.txt", "description": "Demonstration lab exercise." },
+
+    { "title": "OOP Glossary", "category": "references", "type": "Reference", "file": "references/glossary.md", "description": "Short demonstration glossary of key terms." },
+    { "title": "Study Tips", "category": "additional-resources", "type": "Additional Resource", "file": "additional-resources/study-tips.txt", "description": "Demonstration study tips." }
+  ]
+}
